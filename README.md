@@ -87,7 +87,7 @@ Every FW release is bound to one specific sdk-builder tag. You can look up the c
 
 You can downloand specific sdk-builder versions in the release section. Alternatively you may use git to clone the repository.
 
-    git clone git@github.com:WAGO/sdk-builder.git && cd sdk-builder
+    git clone https://github.com/WAGO/sdk-builder.git && cd sdk-builder
 
 Afterwards you can checkout a custom release.
 
