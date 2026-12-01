@@ -3,6 +3,12 @@
 This Repository contains the Dockerfile for the sdk-builder. The sdk-builder is used as base image for all product sdks (PFC200, PFC300, CC100, VTP/CTP & WP400).
 If you prefer to use a virtual machine feel free to use the Dockfile as guideline for the installation process.
 
+The Dockerfile currently uses the Yocto SDK installers for toolchain version `03.00.05` for ARM and AArch64. They are downloaded from the public release [gcc-toolchain-gcc13.4-03.00.05](https://github.com/WAGO/gcc-toolchain/releases/tag/gcc-toolchain-gcc13.4-03.00.05) of `WAGO/gcc-toolchain`.
+
+The locale definitions and character maps for PTXdist's locale generation come from the [GNU glibc 2.39 sources](https://ftp.gnu.org/gnu/glibc/glibc-2.39.tar.xz), matching the SDK's glibc.
+
+The toolchains are installed under `/opt/ybp-glibc-x86_64-wago-toolchain-03.00.05/` (`cortexa8hf-neon-wago-arm-toolchain` and `aarch64-wago-aarch64-toolchain`). These paths differ from version 4.0.0, so use this image only with FW-32 and later.
+
 ## PREREQUISITES
 
 ### 1.) Install docker
@@ -81,6 +87,13 @@ Every FW release is bound to one specific sdk-builder tag. You can look up the c
             <td rowspan=1>-</td>
 	        <td rowspan=1>-</td>
         </tr>
+        <tr>
+            <td rowspan=1>5.0.0</td>
+            <td rowspan=1>FW-32</td>
+            <td rowspan=1>-</td>
+            <td rowspan=1>-</td>
+            <td rowspan=1>-</td>
+            <td rowspan=1>-</td>
         </tr>
     </tbody>
 </table>
